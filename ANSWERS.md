@@ -31,13 +31,17 @@ P10: B, because if the "SettingsContext.js" uses the code "createContext(null)" 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
 
-Bug 1: Why: There was a parenthesis on the code making the code run 
+Bug 1: Why: There was a parenthesis on the code making the code run, it rendered again and again.
+        Fix: Removed the parenthesis.
+
+Bug 2: Why: Because of the heirarchy of the functions it caused an error, and also the code run from top to bottom.
         Fix:
 
-Bug 2:
+Bug 3: Why:
+        Fix:
 
-Bug 3:
+Bug 4: Why:
+        Fix:
 
-Bug 4:
-
-Bug 5:
+Bug 5: Why:
+        Fix:
