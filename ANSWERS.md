@@ -47,6 +47,6 @@ Bug 4:  I saw: Clicking the "Earn a badge" button did not update the screen unti
         Why: The "badges.push(...)" mutated the existing array in place. Because "setBadges(badges)" received the exact same array reference, React assumed nothing changed and skipped re-rendering.
         Fix: By creating a brand-new array copy with the spread operator "(setBadges([...badges, 'Badge ' + (badges.length + 1)]))" so now react can now detect a new reference and re-renders it immediately. Also remove the "badges.push(...)" and "setBadges(badges)" lines.
 
-Bug 5:  I saw:
-        Why:
-        Fix:
+Bug 5:  I saw: There's a random "0" showing up in the PlayerCard when the player has no badges.
+        Why: Because when badges is empty, badges.length evaluates to "0". JavaScript's "&&" operator short-circuits and returns 0, which JSX renders as visible text.
+        Fix: Added a check for "badges.length > 0" so that the <ul> is only rendered when there are badges to show.
