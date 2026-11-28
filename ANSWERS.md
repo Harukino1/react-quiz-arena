@@ -31,17 +31,23 @@ P10: B, because if the "SettingsContext.js" uses the code "createContext(null)" 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
 
-Bug 1: Why: There was a parenthesis on the code making the code run, it rendered again and again.
+Bug 1:  I saw: A blank page with a console error in the DevTools.
+        Why: There was a parenthesis on the code making the code run, it rendered again and again.
         Fix: Removed the parenthesis.
 
-Bug 2: Why: Because of the heirarchy of the functions it caused an error, and also the code run from top to bottom.
+Bug 2:  I saw: When typing in the input field it causes a cursor jump making it unavailable to input text normally.
+        Why: Because of the hierarchy of the functions it caused an error, and also the code run from top to bottom.
+        Fix: Moved the function at the top of the function "PlayerCard" and then passed "name, setName" as props.
+
+Bug 3:  I saw:
+        Why:
         Fix:
 
-Bug 3: Why:
+Bug 4:  I saw:
+        Why:
         Fix:
 
-Bug 4: Why:
-        Fix:
 
-Bug 5: Why:
+Bug 5:  I saw:
+        Why:
         Fix:

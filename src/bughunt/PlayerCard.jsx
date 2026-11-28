@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-function NameField() {
+function NameField({name, setName}) {
     return (
       <input
         value={name}
