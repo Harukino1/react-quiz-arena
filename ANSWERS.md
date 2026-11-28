@@ -22,7 +22,7 @@ P6: B, because if we trace it in the "Timer, FinishScreen, App.jsx" the timer ha
 
 P7: B, because it doesn't have any return clearinterval or just skips it and make a 2 rounds of 1000 miliseconds which is equals to 2 seconds. Actually: The correct answer is B because each tick takes away 2 seconds.
 
-P8:
+P8: B, because each useLocalStorage runs its own useState, so each of the components call its own state whenever adding a score. Acutally: The answer is B and the explanation is the same.
 
 P9:
 
