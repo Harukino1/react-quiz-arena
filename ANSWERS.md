@@ -39,9 +39,9 @@ Bug 2:  I saw: When typing in the input field it causes a cursor jump making it 
         Why: Because of the hierarchy of the functions it caused an error, and also the code run from top to bottom.
         Fix: Moved the function at the top of the function "PlayerCard" and then passed "name, setName" as props.
 
-Bug 3:  I saw:
-        Why:
-        Fix:
+Bug 3:  I saw: Clicking the +5 XP button doesn't add 5 but instead 1.
+        Why: We can see it in the code and especially inside the loop the xp stayed locked to current render snapshot value.
+        Fix: We will pass an updater function to the setXp function instead of passing the current value of xp.
 
 Bug 4:  I saw:
         Why:
