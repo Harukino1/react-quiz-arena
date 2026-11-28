@@ -16,7 +16,7 @@ P3: C, because of the spelling mistake, and if we trace it in the code especiall
 
 P4: A, because tracing it back in the "Questions.jsx" the choosen answer that is wrong turns red and the correct one turn teal/green? and other options fade or the opacity gets lowered. Actually: The answer is A and the explantion is the same.
 
-P5:
+P5: B, because the second "nextRef.current.focus()" is redundant and since there's already a value that is hold on the first focus, and the second one doesn't have any value then it throws an null because the second focus is not focused or simply because the focused button is "null" as stated in the "Question.jsx". Actually: The answer is B, but one thing I noticed in the DevTools it says that I didn't state in my explanation of the answers is "Cannot read properties of null" so that is why it will throw an error.
 
 P6:
 
