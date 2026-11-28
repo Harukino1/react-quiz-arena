@@ -24,9 +24,9 @@ P7: B, because it doesn't have any return clearinterval or just skips it and mak
 
 P8: B, because each useLocalStorage runs its own useState, so each of the components call its own state whenever adding a score. Acutally: The answer is B and the explanation is the same.
 
-P9: C, because when you type the word "Ana" and it has 3 letters and each typed letter re-renders the leaderboard and the Strict Mode renders it twice so that is its 6. Actually: The answer is C because of the strict mode it re-renders it twice.
+P9: C, because when you type the word "Ana" and it has 3 letters and each typed letter re-renders the leaderboard and the Strict Mode renders it twice so that is its 6. Actually: The answer is C because of the strict mode it re-renders it twice so basically 3 x 2 = 6.
 
-P10:
+P10: B, because if the "SettingsContext.js" uses the code "createContext(null)" then "Header.jsx" will be be out of bounds from its provider and the context returns null. Actually: The answer is B and yes the page turned blank because it cannot read the difficulty and it shows a blank because there is no difficulty choosen then it cannot show a questions.
 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
