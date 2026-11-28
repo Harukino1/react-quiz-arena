@@ -1,14 +1,14 @@
 # React Quiz Arena: Answers
 
-Name:
-GitHub username:
+Name: Jethro Salindato
+GitHub username: Harukino1
 
 ## Part B · Predict, then run
 Write each answer BEFORE you run the code. Do not change an answer after you run it:
 a wrong prediction with a correct explanation of what really happened still earns 1 point.
 
-P1:
-P2:
+P1: B, to be honest this was just a randomly picked answer so I can't really explain why I choose this. Actually: When the page is reloaded it showed 2 json file in the network tab.
+P2: B, because of the spelling mistake it can't load/fetch the actual "questions.json" and also its in the code if there's an error. Actually: The correct answer is B, after reloading it, the page showed a "Could not load the questions".
 P3:
 P4:
 P5:
