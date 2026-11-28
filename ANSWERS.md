@@ -31,7 +31,8 @@ P10: B, because if the "SettingsContext.js" uses the code "createContext(null)" 
 ## Part C · Bug hunt
 For each bug: what you saw, why it happened, and how you fixed it.
 
-Bug 1:
+Bug 1: Why: There was a parenthesis on the code making the code run 
+        Fix:
 
 Bug 2:
 
