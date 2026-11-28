@@ -18,9 +18,9 @@ P4: A, because tracing it back in the "Questions.jsx" the choosen answer that is
 
 P5: B, because the second "nextRef.current.focus()" is redundant and since there's already a value that is hold on the first focus, and the second one doesn't have any value then it throws an null because the second focus is not focused or simply because the focused button is "null" as stated in the "Question.jsx". Actually: The answer is B, but one thing I noticed in the DevTools it says that I didn't state in my explanation of the answers is "Cannot read properties of null" so that is why it will throw an error.
 
-P6:
+P6: B, because if we trace it in the "Timer, FinishScreen, App.jsx" the timer has the clearInterval but the quizReducer doesn't have one and why it stops itself because it is in the "App.jsx" the line "timesup" and we can also see that it is under the FinishScreen, that is also why it cleans itself up. Actually: My explanations for the answer is still the same and in my opinion as I can't really say the B is "real" correct answer but B is the correct answer.
 
-P7:
+P7: B, because it doesn't have any return clearinterval or just skips it and make a 2 rounds of 1000 miliseconds which is equals to 2 seconds. Actually: The correct answer is B because each tick takes away 2 seconds.
 
 P8:
 
