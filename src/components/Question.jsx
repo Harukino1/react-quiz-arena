@@ -8,7 +8,7 @@ function optionClass(i, answer, correct) {
   return 'border-stone-200 opacity-50'
 }
 
-function Question({ question, answer, isLast, dispatch }) {
+function Question({ question, answer, isLast, hidden, fiftyUsed, dispatch }) {
   const nextRef = useRef(null)
  
   useEffect(() => {
@@ -18,13 +18,13 @@ function Question({ question, answer, isLast, dispatch }) {
     useEffect(() => {
         function handleKey(e) {
             const n = Number(e.key)
-            if (answer === null && n >= 1 && n <= 4) {
+            if (answer === null && n >= 1 && n <= 4 && !hidden.includes(n - 1)) {
                 dispatch({ type: 'answer', option: n - 1 })
             }
         }
         window.addEventListener('keydown', handleKey)
         return () => window.removeEventListener('keydown', handleKey)
-    }, [answer, dispatch])
+    }, [answer, hidden, dispatch])
  
   let nextLabel = 'Next'
   if (isLast) nextLabel = 'Finish'
@@ -37,6 +37,7 @@ function Question({ question, answer, isLast, dispatch }) {
       <h2 className="mb-5 text-xl font-semibold">{question.question}</h2>
       <div className="flex flex-col gap-3">
         {question.options.map((option, i) => (
+            !hidden.includes(i) && (
           <button
             key={option}
             type="button"
@@ -49,8 +50,18 @@ function Question({ question, answer, isLast, dispatch }) {
           >
             {option}
           </button>
+            )
         ))}
       </div>
+        {answer === null && !fiftyUsed && (
+            <button
+                type="button"
+                onClick={() => dispatch({ type: 'fifty' })}
+                className="mt-4 w-full cursor-pointer rounded-lg border-2 border-stone-300 py-2 font-semibold text-stone-700 hover:border-[#8B1C2C]"
+            >
+                Use 50/50
+            </button>
+        )}
       {answer !== null && (
         <button
           ref={nextRef}

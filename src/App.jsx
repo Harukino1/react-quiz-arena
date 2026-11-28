@@ -73,6 +73,8 @@ function App() {
                 question={questions[index]}
                 answer={answer}
                 isLast={index === questions.length - 1}
+                hidden={state.hidden}
+                fiftyUsed={state.fiftyUsed}
                 dispatch={dispatch}
               />
             </>
