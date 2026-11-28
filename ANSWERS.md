@@ -43,10 +43,9 @@ Bug 3:  I saw: Clicking the +5 XP button doesn't add 5 but instead 1.
         Why: We can see it in the code and especially inside the loop the xp stayed locked to current render snapshot value.
         Fix: We will pass an updater function to the setXp function instead of passing the current value of xp.
 
-Bug 4:  I saw:
-        Why:
-        Fix:
-
+Bug 4:  I saw: Clicking the "Earn a badge" button did not update the screen until another action triggered a re-render.
+        Why: The "badges.push(...)" mutated the existing array in place. Because "setBadges(badges)" received the exact same array reference, React assumed nothing changed and skipped re-rendering.
+        Fix: By creating a brand-new array copy with the spread operator "(setBadges([...badges, 'Badge ' + (badges.length + 1)]))" so now react can now detect a new reference and re-renders it immediately. Also remove the "badges.push(...)" and "setBadges(badges)" lines.
 
 Bug 5:  I saw:
         Why:
