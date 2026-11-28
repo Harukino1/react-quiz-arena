@@ -24,7 +24,7 @@ P7: B, because it doesn't have any return clearinterval or just skips it and mak
 
 P8: B, because each useLocalStorage runs its own useState, so each of the components call its own state whenever adding a score. Acutally: The answer is B and the explanation is the same.
 
-P9:
+P9: C, because when you type the word "Ana" and it has 3 letters and each typed letter re-renders the leaderboard and the Strict Mode renders it twice so that is its 6. Actually: The answer is C because of the strict mode it re-renders it twice.
 
 P10:
 
