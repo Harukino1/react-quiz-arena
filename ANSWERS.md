@@ -14,7 +14,7 @@ P2: B, because of the spelling mistake it can't load/fetch the actual "questions
 
 P3: C, because of the spelling mistake, and if we trace it in the code especially in the "quizReducer.js" there are 3 cases and since "strat" isn't one of the cases it will throw an unknown error hence it is an Uknown Action. Actually: The answer is really C, and because it goes blank and throws an error because it loaded to an unknown action as supposedly the "Questions.jsx". And you can see it in the "App.jsx" in the return Header, the page is ready and when it dispatched it didn't count as "active" because it is a unknown action.
 
-P4:
+P4: A, because tracing it back in the "Questions.jsx" the choosen answer that is wrong turns red and the correct one turn teal/green? and other options fade or the opacity gets lowered. Actually: The answer is A and the explantion is the same.
 
 P5:
 
